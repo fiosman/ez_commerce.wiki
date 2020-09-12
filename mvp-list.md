@@ -8,4 +8,12 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
 * Persist logged in user state upon page visits
   
 
-  
+## User and Admin Dashboard
+* User Dashboard
+  * User is able to change password 
+  * Ability to view recent purchases
+  * View pending transactions  
+* Admin Dashboard 
+  * Ability to upload/remove products to index page 
+  * View list of customers 
+  * Basic analytics (e.g. Total # of sales, # of completed purchases)  
