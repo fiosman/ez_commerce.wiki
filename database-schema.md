@@ -14,7 +14,6 @@
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
-| ```rating```   | integer       | default 1     |
 | ```body```   | text      | not null      |
 | ```price```   | decimal     | not null      |
 | ```created_at``` | datetime        | not null     |
@@ -48,5 +47,6 @@
 | ```body```   | integer       | not null, foreign key      |
 | ```user_id```   | integer      | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
+| ```rating```   | integer       | default 1     |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
