@@ -29,9 +29,9 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
 * Add items 
   * Ability to add products to shopping cart
 * Checkout 
-  * User is able to checkout items
+  * User is able to checkout purchases after a shopping session
 * Persistence 
-  * Pending transactions in a user's shopping cart are saved upon subsequent page visits 
+  * Pending purchases in a user's shopping cart are saved upon subsequent page visits 
 
 ## Payment processing system 
   * Ability for user to enter payment information into a pre-built secured payment system 
