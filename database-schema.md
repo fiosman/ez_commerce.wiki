@@ -47,6 +47,6 @@
 | ```body```   | integer       | not null, foreign key      |
 | ```user_id```   | integer      | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
-| ```rating```   | integer       | default 1     |
+| ```rating```   | integer       | default: 1     |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
