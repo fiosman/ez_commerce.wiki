@@ -17,3 +17,6 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
   * Ability to upload/remove products to index page 
   * View list of customers 
   * Basic analytics (e.g. Total # of sales, # of completed purchases)  
+* Product Feedback 
+  * Users are able to leave ratings on products 
+  * Ability to share feedback, comment on other users' reviews 
