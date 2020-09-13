@@ -9,6 +9,13 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-* index on `username`, `unique: true` 
-* index on `email`, `unique: true` 
-* index on `session_token`, `unique: true` 
+## `products` 
+
+| column name      | data type | constraints   |
+| :---        |    :----:   |          ---: |
+| ```id```   | integer      | not null, primary key |
+| ```rating```   | integer       | not null      |
+| ```body```   | text      | not null      |
+| ```price```   | decimal     | not null      |
+| ```created_at``` | datetime        | not null     |
+| ```updated_at``` | datetime        | not null      |
