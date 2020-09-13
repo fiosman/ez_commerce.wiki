@@ -29,7 +29,7 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-## `cart_items` 
+## `cart` 
 
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
