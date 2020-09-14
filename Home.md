@@ -6,4 +6,4 @@ Welcome to the ez_commerce wiki!
 2. [Database Schema](https://github.com/fiosman/ez_commerce/wiki/database-schema)
 3. State Shape 
 4. Frontend Routes and Components
-5. Backend Routes
+5. [Backend Routes](https://github.com/fiosman/ez_commerce/wiki/backend-routes)
