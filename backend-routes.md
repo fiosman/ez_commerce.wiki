@@ -1,25 +1,25 @@
 # Backend Routes
 ## HTML
-* `GET /` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root` - Root page of app into which frontend will be rendered 
 ## Rails API
 
 ### `users`
-* `PATCH /api/user`
-* `POST /api/user`
+* `PATCH /api/user` - Update user's details
+* `POST /api/user` - Create a user
 
 ### `session` 
-* `DELETE /api/session`
-* `POST /api/session` 
+* `DELETE /api/session` - sign out
+* `POST /api/session` - sign in
 
 ### `products` 
-* `POST /api/products`
-* `DELETE /api/products/:id` 
-* `PATCH /api/products/:id`
-* `GET /api/products/:id`
+* `POST /api/products` - Create a product
+* `DELETE /api/products/:id` - Delete a product
+* `PATCH /api/products/:id` - Update a product
+* `GET /api/products/:id` - Fetch a product
 
 ### `reviews`
-* `POST /api/products/:product_id/reviews` 
-* `GET /api/products/:product_id/reviews` 
+* `POST /api/products/:product_id/reviews` - Post a review for a certain product
+* `GET /api/products/:product_id/reviews` - Fetch all reviews for a product 
 
 ### `orders` 
 
