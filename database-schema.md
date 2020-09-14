@@ -19,6 +19,28 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
+## `order` 
+
+| column name      | data type | constraints   |
+| :---        |    :----:   |          ---: |
+| ```id```   | integer      | not null, primary key |
+| ```user_id```   | integer       | not null, foreign key      |
+| ```product_id```   | integer      | not null, foreign key      |
+| ```created_at``` | datetime        | not null     |
+| ```updated_at``` | datetime        | not null      |
+
+## `reviews` 
+
+| column name      | data type | constraints   |
+| :---        |    :----:   |          ---: |
+| ```id```   | integer      | not null, primary key |
+| ```body```   | integer       | not null, foreign key      |
+| ```user_id```   | integer      | not null, foreign key      |
+| ```product_id```   | integer      | not null, foreign key      |
+| ```rating```   | integer       | not null, default: 1     |
+| ```created_at``` | datetime        | not null     |
+| ```updated_at``` | datetime        | not null      |
+
 ## `categories` 
 
 | column name      | data type | constraints   |
@@ -28,12 +50,12 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-## `order` 
+## `categories_products`
 
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
-| ```user_id```   | integer       | not null, foreign key      |
+| ```category_id```   | integer       | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
@@ -54,27 +76,5 @@
 | ```quantity```   | integer       | not null    |
 | ```cart_id```   | integer      | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
-| ```created_at``` | datetime        | not null     |
-| ```updated_at``` | datetime        | not null      |
-
-## `categories_products`
-
-| column name      | data type | constraints   |
-| :---        |    :----:   |          ---: |
-| ```id```   | integer      | not null, primary key |
-| ```category_id```   | integer       | not null, foreign key      |
-| ```product_id```   | integer      | not null, foreign key      |
-| ```created_at``` | datetime        | not null     |
-| ```updated_at``` | datetime        | not null      |
-
-## `reviews` 
-
-| column name      | data type | constraints   |
-| :---        |    :----:   |          ---: |
-| ```id```   | integer      | not null, primary key |
-| ```body```   | integer       | not null, foreign key      |
-| ```user_id```   | integer      | not null, foreign key      |
-| ```product_id```   | integer      | not null, foreign key      |
-| ```rating```   | integer       | not null, default: 1     |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
