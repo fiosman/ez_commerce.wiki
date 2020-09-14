@@ -21,6 +21,8 @@
 * `POST /api/products/:product_id/reviews` - Post a review for a certain product
 * `GET /api/products/:product_id/reviews` - Fetch all reviews for a product 
 
+### `categories` 
+
 ### `orders` 
 
 ### `cart_items` 
