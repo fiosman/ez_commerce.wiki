@@ -19,6 +19,15 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
+## `categories` 
+
+| column name      | data type | constraints   |
+| :---        |    :----:   |          ---: |
+| ```id```   | integer      | not null, primary key |
+| ```tagging```   | string     | not null      |
+| ```created_at``` | datetime        | not null     |
+| ```updated_at``` | datetime        | not null      |
+
 ## `order` 
 
 | column name      | data type | constraints   |
