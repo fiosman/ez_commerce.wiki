@@ -21,7 +21,7 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
 
 * Feedback 
   * Users are able to leave ratings on products 
-  * Ability to share feedback, comment on other users' reviews 
+  * Ability to share descriptive feedback
 * Filtering 
   * User is able to filter and view products by various attributes (i.e. most purchased, within a certain price range, rating, category) 
 * Search 
