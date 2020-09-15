@@ -14,6 +14,7 @@
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
+| ```category_id```   | integer      | not null, foreign key |
 | ```body```   | text      | not null      |
 | ```price```   | decimal     | not null      |
 | ```created_at``` | datetime        | not null     |
