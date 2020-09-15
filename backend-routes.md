@@ -22,6 +22,8 @@
 * `GET /api/products/:product_id/reviews` - Fetch all reviews for a product 
 
 ### `categories` 
+* `POST /api/products/:product_id/category` - Create a category for a product 
+* `DELETE /api/products/:product_id/category` - Delete a product's category
 
 ### `orders` 
 
