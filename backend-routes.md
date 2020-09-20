@@ -33,3 +33,5 @@
 * `UPDATE /api/cart/cart_items/:id` - Update an item within a user's cart
 
 ### `cart`
+* `POST /api/user/cart` - Create a cart for a user 
+* `GET /api/user/cart` - View a user's cart
