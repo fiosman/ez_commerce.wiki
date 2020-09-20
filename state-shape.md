@@ -66,11 +66,13 @@
     session: ["Incorrect username/password credentials"], 
     review: ["You must leave a rating"],
   }, 
-  filters: { 
-    categories: ["Misc"], 
-    minPrice: 1, 
-    maxPrice: 2000,
-    minRating: 3,
-  }  
+  ui: { 
+    filters: { 
+      categories: ["Misc"], 
+      minPrice: 1, 
+      maxPrice: 2000,
+      minRating: 3,
+    },  
+  }
 }
 ```
