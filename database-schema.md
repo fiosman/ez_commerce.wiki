@@ -35,7 +35,7 @@
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
-| ```body```   | integer       | not null, foreign key      |
+| ```body```   | text       | not null, foreign key      |
 | ```user_id```   | integer      | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
 | ```rating```   | integer       | not null, default: 1     |
