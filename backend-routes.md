@@ -26,6 +26,9 @@
 * `DELETE /api/products/:product_id/category` - Delete a product's category
 
 ### `orders` 
+* `POST /api/user/orders` - Create an order 
+* `GET api/user/orders/:id` - Fetch an order's details
+* `DELETE api/user/orders/:id` - Delete a user's order
 
 ### `cart_items`
 * `POST /api/cart/cart_items` - Create an item in a user's cart 
