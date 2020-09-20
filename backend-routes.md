@@ -27,6 +27,9 @@
 
 ### `orders` 
 
-### `cart_items` 
+### `cart_items`
+* `POST /api/cart/cart_items` - Create an item in a user's cart 
+* `DELETE /api/cart/cart_items/:id` - Delete an item from a user's cart
+* `UPDATE /api/cart/cart_items/:id` - Update an item within a user's cart
 
 ### `cart`
