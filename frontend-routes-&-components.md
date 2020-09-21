@@ -1,4 +1,4 @@
-# Frontend Routes
+# Frontend Routes and Components
 
 The below routes/component structure shows which components get rendered on the frontend given a route. 
 
