@@ -1,4 +1,4 @@
-EzCommerce is a e-commerce web application that allows users to purchase products with ease. A simple dashboard for administrators to add, update and delete products is also integrated into the application. 
+EzCommerce is a e-commerce application that allows users to purchase products with ease. A simple dashboard for administrators to add, update and delete products is also integrated into the application. 
 
 # EzCommerce Design Documents
 
