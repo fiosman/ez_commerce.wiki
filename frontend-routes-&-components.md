@@ -1,1 +1,28 @@
 # Frontend Routes
+
+The below routes/component structure shows which components get rendered given a route. 
+
+* /
+  * Splash
+* /login 
+  * SessionForm 
+* /signup 
+  * SessionForm 
+* /user/dashboard
+  * UserDashboard
+* /user/admin
+  * AdminDashboard
+    * ProductForm 
+    * AnalyticsIndex
+* /products/
+  * ProductsIndex 
+    * ProductIndexItem
+* /products/:productId 
+  * ProductShow
+  * ReviewForm 
+  * ProductReviewsIndex
+* /user/cart 
+  * CartShow 
+  * CartItemsIndex
+* /user/orders 
+  * OrdersIndex 
