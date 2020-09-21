@@ -1,6 +1,6 @@
 # Frontend Routes
 
-The below routes/component structure shows which components get rendered given a route. 
+The below routes/component structure shows which components get rendered on the frontend given a route. 
 
 * /
   * Splash
