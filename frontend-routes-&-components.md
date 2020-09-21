@@ -18,6 +18,7 @@ The below routes/component structure shows which components get rendered on the 
   * `ProductsIndex` 
     * `ProductIndexItem`
     * `SearchItem`
+    * `ProductFilter`
 * `/products/:productId` 
   * `ProductShow`
   * `ReviewForm`
