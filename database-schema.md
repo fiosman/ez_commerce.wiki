@@ -63,15 +63,6 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-## `categories_products`
-
-| column name      | data type | constraints   |
-| :---        |    :----:   |          ---: |
-| ```id```   | integer      | not null, primary key |
-| ```category_id```   | integer       | not null, foreign key      |
-| ```product_id```   | integer      | not null, foreign key      |
-| ```created_at``` | datetime        | not null     |
-| ```updated_at``` | datetime        | not null      |
 
 ## `cart` 
 
