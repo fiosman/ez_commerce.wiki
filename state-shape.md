@@ -42,7 +42,16 @@
         price: 4.99,
         reviewIds: [2]
       },
-    }, 
+    },
+    categories: { 
+      1: { 
+        id: 1, 
+        tagging: "Misc"
+      }, 
+      2: { 
+        id: 2, 
+        tagging: "Electronics"
+      }, 
     reviews: { 
      1: { 
        id: 1,
@@ -68,7 +77,7 @@
   }, 
   ui: { 
     filters: { 
-      categories: ["Misc"], 
+      category_ids: [1,2], 
       minPrice: 1, 
       maxPrice: 2000,
       minRating: 3,
