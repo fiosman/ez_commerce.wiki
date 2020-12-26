@@ -10,8 +10,8 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
 ## Admin Dashboard 
   * Ability to upload/remove products to index page
   * Inventory Management  
-  * View list of customers - Incomplete
-  * Basic analytics (e.g. total # of sales, # of completed purchases) - <span style="color:red">*Incomplete*</span>
+  * View list of customers - **Incomplete**
+  * Basic analytics (e.g. total # of sales, # of completed purchases) - **Incomplete**
 
 ## Products 
 
@@ -32,6 +32,6 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
   * Pending purchases in a user's shopping cart are saved upon subsequent page visits 
 
 ## Payment processing system
-  * Ability for user to enter payment information into a pre-built secured payment system - Incomplete
-  * Connect with backend API (i.e. change product status from pending to purchased) - Incomplete
+  * Ability for user to enter payment information into a pre-built secured payment system - **Incomplete**
+  * Connect with backend API (i.e. change product status from pending to purchased) - **Incomplete**
 
