@@ -42,13 +42,12 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-
 ## `carts` 
 
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
-| ```user_id```   | integer      | foreign_key |
+| ```user_id```   | integer      | foreign key |
 | ```cart_token```   | string     | not null |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
