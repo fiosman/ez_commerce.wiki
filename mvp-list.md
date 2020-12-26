@@ -31,7 +31,7 @@ EzCommerce is a e-commerce web application that simplifies shopping experience f
 * Persistence 
   * Pending purchases in a user's shopping cart are saved upon subsequent page visits 
 
-## Payment processing system - Incomplete
-  * Ability for user to enter payment information into a pre-built secured payment system 
-  * Connect with backend API (i.e. change product status from pending to purchased)
+## Payment processing system
+  * Ability for user to enter payment information into a pre-built secured payment system - Incomplete
+  * Connect with backend API (i.e. change product status from pending to purchased) - Incomplete
 
