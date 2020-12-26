@@ -9,16 +9,6 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-
-## ```roles```
-
-| column name      | data type | constraints   |
-| :---        |    :----:   |          ---: |
-| ```id```   | integer      | not null, primary key |
-| ```role```   | string        | not null, indexed, unique      |
-| ```created_at``` | datetime        | not null     |
-| ```updated_at``` | datetime        | not null      |
-
 ## `products` 
 
 | column name      | data type | constraints   |
