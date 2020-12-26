@@ -21,16 +21,6 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-## `order` 
-
-| column name      | data type | constraints   |
-| :---        |    :----:   |          ---: |
-| ```id```   | integer      | not null, primary key |
-| ```user_id```   | integer       | not null, foreign key      |
-| ```product_id```   | integer      | not null, foreign key      |
-| ```created_at``` | datetime        | not null     |
-| ```updated_at``` | datetime        | not null      |
-
 ## `reviews` 
 
 | column name      | data type | constraints   |
