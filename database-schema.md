@@ -52,12 +52,12 @@
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
-## `cart_items` 
+## `line_items` 
 
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
-| ```quantity```   | integer       | not null    |
+| ```quantity```   | integer       | default: 1, not null    |
 | ```cart_id```   | integer      | not null, foreign key      |
 | ```product_id```   | integer      | not null, foreign key      |
 | ```created_at``` | datetime        | not null     |
