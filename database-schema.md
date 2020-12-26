@@ -43,11 +43,13 @@
 | ```updated_at``` | datetime        | not null      |
 
 
-## `cart` 
+## `carts` 
 
 | column name      | data type | constraints   |
 | :---        |    :----:   |          ---: |
 | ```id```   | integer      | not null, primary key |
+| ```user_id```   | integer      | foreign_key |
+| ```cart_token```   | string     | not null |
 | ```created_at``` | datetime        | not null     |
 | ```updated_at``` | datetime        | not null      |
 
