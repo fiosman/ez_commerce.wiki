@@ -4,15 +4,20 @@
 ## Rails API
 
 ### `users`
-* `PATCH /api/user` - Update user's details
-* `POST /api/user` - Create a user
+* `PATCH /api/users/:id` - Update user's details
+* `POST /api/users` - Create a user
+* `GET /api/users` - View all registered users 
 
 ### `session` 
 * `DELETE /api/session` - sign out
 * `POST /api/session` - sign in
 
+### `cart`
+* `GET /api/session/cart` - View a user's cart
+
 ### `products` 
 * `POST /api/products` - Create a product
+* `GET /api/products` - Fetch all products
 * `DELETE /api/products/:id` - Delete a product
 * `PATCH /api/products/:id` - Update a product
 * `GET /api/products/:id` - Fetch a product
@@ -22,19 +27,12 @@
 * `GET /api/products/:product_id/reviews` - Fetch all reviews for a product 
 
 ### `categories` 
-* `POST /api/products/:product_id/category` - Create a category for a product 
-* `DELETE /api/products/:product_id/category` - Delete a product's category
-
-### `orders` 
-* `POST /api/user/orders` - Create an order 
-* `GET api/user/orders/:id` - Fetch an order's details
-* `DELETE api/user/orders/:id` - Delete a user's order
+* `POST /api/categories` - Create a category
+* `DELETE /api/categories/:id` - Delete a category
+* `GET /api/categories` - Fetch all categories
 
 ### `cart_items`
-* `POST /api/cart/cart_items` - Create an item in a user's cart 
-* `DELETE /api/cart/cart_items/:id` - Delete an item from a user's cart
-* `UPDATE /api/cart/cart_items/:id` - Update an item within a user's cart
-
-### `cart`
-* `POST /api/user/cart` - Create a cart for a user 
-* `GET /api/user/cart` - View a user's cart
+* `POST /api/line_items` - Create an item in a user's cart 
+* `GET /api/line_items` - Fetch all items in a user's cart
+* `DELETE /api/line_items/:id` - Delete an item from a user's cart
+* `PATCH /api/line_items/:id` - Update an item in a user's cart
